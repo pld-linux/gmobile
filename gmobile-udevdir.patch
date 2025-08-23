@@ -1,0 +1,11 @@
+--- gmobile-0.4.0/meson.build.orig	2025-06-22 10:36:19.000000000 +0200
++++ gmobile-0.4.0/meson.build	2025-08-23 13:35:06.038792554 +0200
+@@ -17,7 +17,7 @@ libdir = prefix / get_option('libdir')
+ libexecdir = prefix / get_option('libexecdir')
+ pkgdatadir = datadir / meson.project_name()
+ pkglibdir = libdir / meson.project_name()
+-udevdir = prefix / 'lib' / 'udev'
++udevdir = '/lib/udev'
+ vapidir = datadir / 'vala' / 'vapi'
+ installed_tests_metadir = datadir / 'installed-tests' / meson.project_name()
+ installed_tests_execdir = libexecdir / 'installed-tests' / meson.project_name()
