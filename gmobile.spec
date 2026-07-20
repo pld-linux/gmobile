@@ -6,12 +6,12 @@
 Summary:	Functions useful in mobile related, GLib based projects
 Summary(pl.UTF-8):	Funkcje przydatne w opartych na GLib projektach dla urządzeń przenośnych
 Name:		gmobile
-Version:	0.4.0
+Version:	0.7.2
 Release:	1
 License:	LGPL v2.1+
 Group:		Libraries
 Source0:	https://sources.phosh.mobi/releases/gmobile/%{name}-%{version}.tar.xz
-# Source0-md5:	199280c27a2af099ce22b7375c176b94
+# Source0-md5:	d1f05ae3d3ddc7ce30726b7b60cb954f
 Patch0:		%{name}-udevdir.patch
 URL:		https://gitlab.gnome.org/World/Phosh/gmobile
 # rst2man
@@ -128,8 +128,9 @@ rm -rf $RPM_BUILD_ROOT
 %attr(755,root,root) %{_bindir}/gm-display-panel-preview
 %attr(755,root,root) %{_bindir}/gm-display-panel-run-phosh
 %attr(755,root,root) %{_bindir}/gm-timeout
-%attr(755,root,root) %{_libdir}/libgmobile.so.0
+%{_libdir}/libgmobile.so.0
 %{_libdir}/girepository-1.0/Gm-0.typelib
+/lib/udev/hwdb.d/61-gmobile-torch.hwdb
 /lib/udev/hwdb.d/61-gmobile-wakeup.hwdb
 /lib/udev/rules.d/61-gmobile.rules
 %{_mandir}/man5/gmobile.udev.5*
