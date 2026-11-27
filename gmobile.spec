@@ -6,12 +6,12 @@
 Summary:	Functions useful in mobile related, GLib based projects
 Summary(pl.UTF-8):	Funkcje przydatne w opartych na GLib projektach dla urządzeń przenośnych
 Name:		gmobile
-Version:	0.7.2
+Version:	0.7.5
 Release:	1
 License:	LGPL v2.1+
 Group:		Libraries
 Source0:	https://sources.phosh.mobi/releases/gmobile/%{name}-%{version}.tar.xz
-# Source0-md5:	d1f05ae3d3ddc7ce30726b7b60cb954f
+# Source0-md5:	efe12ba9b58bbf22ad0d52ac365e20c6
 Patch0:		%{name}-udevdir.patch
 URL:		https://gitlab.gnome.org/World/Phosh/gmobile
 # rst2man
@@ -19,7 +19,7 @@ BuildRequires:	docutils
 %{?with_apidocs:BuildRequires:	gi-docgen >= 2021.1}
 BuildRequires:	glib2-devel >= 1:2.78
 BuildRequires:	json-glib-devel >= 1.6.2
-BuildRequires:	meson >= 0.56.1
+BuildRequires:	meson >= 0.58.0
 BuildRequires:	ninja >= 1.5
 BuildRequires:	pkgconfig
 BuildRequires:	rpm-build >= 4.6
