@@ -27,8 +27,8 @@ BuildRequires:	rpmbuild(macros) >= 2.042
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	vala
 BuildRequires:	xz
-Requires:	glib2 >= 1:2.78
-Requires:	json-glib >= 1.6.2
+Requires:	glib2%{?_isa} >= 1:2.78
+Requires:	json-glib%{?_isa} >= 1.6.2
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
@@ -46,9 +46,9 @@ przeniesione do bibliotek glib lub libgnome-desktop. Obecnie nie ma
 Summary:	Header files for gmobile library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki gmobile
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	glib2-devel >= 1:2.78
-Requires:	json-glib-devel >= 1.6.2
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	glib2-devel%{?_isa} >= 1:2.78
+Requires:	json-glib-devel%{?_isa} >= 1.6.2
 
 %description devel
 Header files for gmobile library.
@@ -60,7 +60,7 @@ Pliki nagłówkowe biblioteki gmobile.
 Summary:	Static gmobile library
 Summary(pl.UTF-8):	Statyczna biblioteka gmobile
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 Static gmobile library.
